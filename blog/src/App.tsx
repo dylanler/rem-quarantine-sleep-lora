@@ -121,7 +121,7 @@ export default function App() {
               Read LaTeX Paper (PDF)
             </a>
             <a
-              href="https://github.com/solanaminter/rem-quarantine-sleep-lora"
+              href="https://github.com/dylanler/rem-quarantine-sleep-lora"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-100 font-medium text-sm transition"
@@ -422,7 +422,7 @@ export default function App() {
   title  = {REM Quarantine: Sleep-Phase Consolidation Separates
             True Capabilities from Reward-Hacking LoRA Subspaces},
   year   = {2026},
-  url    = {https://github.com/solanaminter/rem-quarantine-sleep-lora}
+  url    = {https://github.com/dylanler/rem-quarantine-sleep-lora}
 }`}</pre>
           </div>
         </section>
